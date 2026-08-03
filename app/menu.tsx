@@ -109,7 +109,7 @@ export function Menu() {
             <article className={`menu-card ${index % 3 === 1 ? "dark" : ""}`} key={section.id}>
               <div className="card-heading"><span>{section.eyebrow}</span><h3>{section.title}</h3></div>
               <div className="items">
-                {section.items.map((item) => <div className="item" key={`${section.id}-${item.name}`}><div><h4>{item.name}</h4>{item.note && <p>{item.note}</p>}</div><strong>{item.price}</strong></div>)}
+                {section.items.map((item, itemIndex) => <div className="item" key={`${section.id}-${item.name}-${itemIndex}`}><div><h4>{item.name}</h4>{item.note && <p>{item.note}</p>}</div><strong>{item.price}</strong></div>)}
               </div>
             </article>
           ))}

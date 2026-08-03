@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://oblaka-menu.ru"),
+  metadataBase: new URL("https://oblaka-menu-perm.ng-ogiangtrinh3104.chatgpt.site"),
   title: "Облака — ресторан & бар",
   description: "Меню ресторана «Облака» в Перми.",
   icons: { icon: "/favicon.svg" },
